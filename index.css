@@ -1,0 +1,199 @@
+
+body, .logo-text, .nav-link, .login-link, .signup-btn {
+  font-family: 'Righteous', cursive;
+}
+
+.logo-text {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.nav-link {
+  color: #000;
+  transition: color 0.3s;
+}
+.nav-link:hover {
+  color: #2563eb;
+}
+
+.icon {
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.icon:hover {
+  transform: scale(1.1);
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #22c55e; 
+  color: white;
+  font-size: 0.7rem;
+  padding: 2px 5px;
+  border-radius: 999px;
+}
+
+.login-link {
+  color: #6b7280; 
+  transition: color 0.3s;
+}
+.login-link:hover {
+  color: #2563eb;
+}
+
+.signup-btn {
+  padding: 8px 16px;
+  background: linear-gradient(to right, #3b82f6, #9333ea); /* blue → purple */
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: opacity 0.3s;
+}
+.signup-btn:hover {
+  opacity: 0.9;
+}
+
+.hero-right { min-height: 480px; }
+@media (min-width: 1024px) {
+  .hero-right { min-height: 560px; }
+}
+
+
+.hero-ellipse {
+  position: absolute;
+  right: 1rem;             
+  top: 50%;
+  transform: translateY(-50%);
+  width: clamp(280px, 40vw, 520px);
+  z-index: 0;               
+  opacity: 0.95;
+}
+
+
+.hero-woman {
+  position: relative;
+  z-index: 10;
+  width: clamp(260px, 34vw, 480px);
+}
+
+
+.quote-box {
+  position: absolute;
+  left: -1.5rem;           
+  top: 12%;
+  z-index: 20;
+  text-align: left;
+}
+@media (min-width: 1024px) {
+  .quote-box { left: -6rem; top: 10%; }
+}
+
+
+.quote-line {
+  height: 90px;
+  width: auto;
+  display: block;
+}
+@media (min-width: 641px) and (max-width: 1024px) {
+  .hero-ellipse {
+    width: 350px;
+  }
+  .hero-woman {
+    width: 320px;
+  }
+  .quote-box {
+    position: absolute;
+    top: 20px;
+    left: -10px;
+  }
+}
+
+
+
+.container div:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+
+
+.why-learn-section {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+
+.category-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+
+section img:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease-in-out;
+}
+
+/* 🖥️ Large screens */
+@media (min-width: 1025px) {
+  .hero-ellipse {
+    width: 430px;
+  }
+  .hero-woman {
+    width: 450px;
+  }
+}
+/* Partner logos responsiveness */
+@media (max-width: 640px) {
+  .container img {
+    height: 30px !important; /* smaller logos on mobile */
+  }
+}
+
+@media (max-width: 768px) {
+
+    .why-learn-section h2 {
+    font-size: 1.5rem;
+  }
+  .why-learn-section p {
+    font-size: 0.9rem;
+  }
+  .why-learn-section img {
+    height: 40px;
+  }
+  .why-learn-section .grid {
+    gap: 2rem;
+  }
+  .why-learn-section .border-r {
+    border-right: none; 
+  }
+
+.top-categories h2 {
+    font-size: 1.5rem;
+  }
+  .top-categories p {
+    font-size: 0.9rem;
+  }
+  .category-card {
+    padding: 1.5rem;
+  }
+  section h2 {
+    font-size: 1.75rem;
+  }
+  section p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  section h2 {
+    font-size: 1.5rem;
+  }
+}
+
+
